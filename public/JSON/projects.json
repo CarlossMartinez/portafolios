@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Proyecto All Multimedia",
+    "desc": "Es un proyecto realizado para una multinacional que buscaba crear un entorno front-end para un reproductor multimedia",
+    "url": "/assets/img1.png"
+  },
+  {
+    "id": 2,
+    "title": "Proyecto FreeForAll",
+    "desc": "Es un proyecto realizado para una compañia llamada FreeForAll",
+    "url": "/assets/Imagen2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Proyecto MAC",
+    "desc": "Es un proyecto realizado para APPLE ya que buscaban mejorar el apartado front-end de el safari de mac",
+    "url": "/assets/Imagen3.png"
+  }
+]
